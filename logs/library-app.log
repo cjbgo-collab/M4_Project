@@ -1,0 +1,22 @@
+2026-01-22 18:11:53.599 [INFO] M4_Project_Grp2.LibraryApplication - LibraryApplication starting...
+2026-01-22 18:16:16.957 [INFO] M4_Project_Grp2.LibraryApplication - Active user: CJ
+2026-01-22 18:16:16.970 [INFO] M4_Project_Grp2.LibraryApplication - Initial books loaded into available list: 5
+2026-01-22 18:16:35.432 [WARN] M4_Project_Grp2.LibraryApplication - Borrow error: Invalid Selection.
+2026-01-22 18:17:02.804 [WARN] M4_Project_Grp2.LibraryApplication - Attempt to add duplicate book ID: 1
+2026-01-22 18:17:12.470 [INFO] M4_Project_Grp2.Library - Loan added for user=CJ
+2026-01-22 18:17:12.471 [INFO] M4_Project_Grp2.LibraryApplication - Borrowed: 'Algorithms' by user CJ
+2026-01-22 18:17:18.469 [WARN] M4_Project_Grp2.LibraryApplication - Borrow failed. Book ID not found or unavailable: 6
+2026-01-22 18:17:23.835 [WARN] M4_Project_Grp2.LibraryApplication - Borrow failed. Book ID not found or unavailable: 5
+2026-01-22 18:20:34.295 [WARN] M4_Project_Grp2.LibraryApplication - Return failed. User 'CJ' doesn't have book with ID: 1
+2026-01-22 18:20:43.279 [INFO] M4_Project_Grp2.Library - removeLoan for bookId=5 removed=1
+2026-01-22 18:20:43.280 [INFO] M4_Project_Grp2.LibraryApplication - Returned: 'Algorithms' by user CJ
+2026-01-22 18:21:11.510 [INFO] M4_Project_Grp2.Library - Loan added for user=CJ
+2026-01-22 18:21:11.510 [INFO] M4_Project_Grp2.LibraryApplication - Borrowed: 'Java Basics' by user CJ
+2026-01-22 18:21:43.234 [INFO] M4_Project_Grp2.LibraryApplication - Book added: 6 | JAVA BASIC | SIR REY
+2026-01-22 18:22:44.252 [INFO] M4_Project_Grp2.LibraryApplication - Removed available book ID: 6
+2026-01-22 18:22:56.078 [INFO] M4_Project_Grp2.Library - removeLoan for bookId=1 removed=1
+2026-01-22 18:22:56.079 [INFO] M4_Project_Grp2.LibraryApplication - Removed borrowed book (loan deleted), ID: 1
+2026-01-22 18:24:40.603 [WARN] M4_Project_Grp2.LibraryApplication - Borrow failed. Book ID not found or unavailable: 7
+2026-01-22 18:25:26.246 [INFO] M4_Project_Grp2.LibraryApplication - Updated book ID: 3
+2026-01-22 18:25:33.662 [WARN] M4_Project_Grp2.LibraryApplication - Update failed. Book ID not found: 7
+2026-01-22 18:25:41.823 [WARN] M4_Project_Grp2.LibraryApplication - Invalid menu selection: 11

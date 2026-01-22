@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!--
+      LOGGING CONFIGURATION (Logback)
+      - Console + daily rolling file
+      - Root level: INFO
+      - Package logger (M4_Project_Grp2): DEBUG (more verbose for your code)
+    -->
+
+    <!-- Console Appender -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- Pattern: timestamp, level, logger name, message -->
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%level] %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Daily Rolling File Appender -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!--
+          NOTE: We write to 'logs/' folder at project root (recommended).
+          If you insist on 'src/logs', change this to: src/logs/bank-app.log
+          but be aware it may not be writable in all environments.
+        -->
+        <file>src/logs/library-app.log</file>
+        <append>true</append>
+
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%level] %logger - %msg%n</pattern>
+        </encoder>
+
+        <!-- Rotate daily; keep 30 days; cap total to 1GB -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>src/logs/library-app-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+            <cleanHistoryOnStart>true</cleanHistoryOnStart>
+        </rollingPolicy>
+    </appender>
+
+    <!-- Root logger controls overall minimum level of logging -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+    <!--
+      Package-specific logger: set your app package to DEBUG to see detailed events
+      while keeping 3rd-party frameworks at INFO.
+    -->
+    <logger name="M4_Project_Grp2" level="DEBUG"/>
+</configuration>
